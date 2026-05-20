@@ -2,7 +2,8 @@ import dynamic from "next/dynamic";
 import { Builder } from "@builder.io/react";
 
 Builder.registerComponent(dynamic(() => import("./index")), {
-  name: "Support Resources",
+  name: "Module4",
+  friendlyName: "Support Resources",
   inputs: [
     {
       name: "backgroundImage",
